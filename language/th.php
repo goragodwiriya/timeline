@@ -1880,6 +1880,8 @@ return array(
   'The end time is before the start time' => 'เวลาสิ้นสุดอยู่ก่อนเวลาเริ่ม',
   'The end time is invalid' => 'เวลาสิ้นสุดไม่ถูกต้อง',
   'The first picture is the album cover.' => 'รูปภาพแรกจะเป็นปกอัลบั้ม',
+  'The Hub\'s built-in provider cannot be deleted' => 'ไม่สามารถลบผู้ให้บริการที่มาพร้อมกับ Hub ได้',
+  'The Hub\'s built-in provider cannot be edited' => 'ไม่สามารถแก้ไขผู้ให้บริการที่มาพร้อมกับ Hub ได้',
   'The item has been deleted (#%d)' => 'รายการถูกลบแล้ว (#%d)',
   'The link is valid for :minutes minutes.' => 'ลิงก์นี้ใช้ได้ภายใน :minutes นาที',
   'The members status of the site' => 'สถานะสมาชิกของเว็บไซต์',
